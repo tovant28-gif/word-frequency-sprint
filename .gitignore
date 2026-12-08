@@ -1,0 +1,9 @@
+# make.fun kit (re-downloadable from the bounty page) and local scratch
+kit.tar.gz
+u-jolly-walrus-51-7365-word-frequency-sprint-fastest-fb303fae-kit/
+# local benchmarks and the standalone Python 3.13 used only for testing
+bench/
+.py313/
+out/
+scores/
+__pycache__/
